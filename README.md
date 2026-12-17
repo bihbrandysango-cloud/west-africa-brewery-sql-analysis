@@ -44,7 +44,7 @@ The territories used throughout are:
 - **Beers:** Budweiser, Castle Lite, Eagle Lager and Trophy
 - **Malts:** Beta Malt, Grand Malt and Hero
 
-This began as a group assignment on a fellowship SQL module. This version is my own rework: I ran every query against the data, found and fixed several that answered a different question from the one asked, and wrote up what the numbers mean.
+I wrote the original SQL for this project during a fellowship module. Claude, an AI assistant, later helped me check it, correct six queries and prepare the write-up.
 
 ---
 
